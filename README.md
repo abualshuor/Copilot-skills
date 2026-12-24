@@ -1,0 +1,74 @@
+# Copilot skills
+
+Seven skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
+
+| Skill | What it gives you |
+|---|---|
+| [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
+| [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
+| [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
+| [design-slides](design-slides/SKILL.md) | Polished slides, in any template or none |
+| [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
+| [decision-analysis](decision-analysis/SKILL.md) | One recommendation and its trade-offs |
+| [critical-review](critical-review/SKILL.md) | A tough read before something goes out |
+
+## Get the files
+
+- **All of them:** select **Code**, then **Download ZIP**, and extract it.
+- **One skill:** open its link in the table, then use the copy or download icon at the top right of the file.
+
+## Install
+
+**Copilot Chat and Cowork**
+
+1. Open **Plugins > Add > Upload**.
+2. Choose the SKILL.md inside one skill folder. Repeat for the others.
+3. Start a new conversation.
+
+**Excel and PowerPoint**
+
+1. In the Copilot pane, open the **...** menu, then **Manage plugins** (Excel) or **Manage skills** (PowerPoint), then **Custom skills**.
+2. Select **Create OneDrive folder**, then **Open skills folder**.
+3. Copy the skill folders into it, keeping their names. In PowerPoint, select **Refresh**.
+
+**A Copilot agent or another AI chat**
+
+Copy everything below the second `---` line of a SKILL.md. Paste it into the agent's instructions, or at the start of a chat.
+
+## Use
+
+- Choose GPT-6.2 Sol by name in the model picker, not Auto.
+- Ask as you normally would. To be sure that a skill is used, name it: "Use the design-slides skill."
+- Say who will read the result and what they have to decide.
+- Use one to three skills on a task, for example research-brief, then decision-analysis, then design-slides.
+- Review important work in a new conversation with critical-review. The chat that wrote a draft is a poor judge of it.
+- When Copilot repeats a mistake, add one line about it under **Traps** in that skill.
+
+## How they check themselves
+
+Telling a model to "double-check" isn't enough: without new evidence it can [turn right answers into wrong ones](https://arxiv.org/abs/2609.35832). These skills use steps that held up in published tests. Those tests used other models, so compare the results on your own work.
+
+- **Go back to something outside the draft**: the source, a recalculation or the rendered slide.
+- **Ask open questions about its own claims** and answer them from the source, not from the draft ([Chain-of-Verification](https://arxiv.org/abs/2309.11495)).
+- **Change an answer only on evidence**, also when someone pushes back ([Thinking-in-Bets](https://arxiv.org/abs/2610.34654)).
+- **Turn an opinion into a neutral question** before analysing it ([Ask don't tell](https://arxiv.org/abs/2602.23971)).
+- **Look past the likely ideas** by estimating how common each one is ([Verbalized Sampling](https://arxiv.org/abs/2510.01171)).
+- **Put the request before the skill's defaults**, because in one study most skill failures were missed or wrongly filled requirements ([study](https://arxiv.org/abs/2608.11888)).
+- **Stay short**: focused skills help and exhaustive ones hurt ([SkillsBench](https://arxiv.org/abs/2602.12670)).
+
+## Always-on instructions
+
+Paste these into Copilot's custom instructions. They cover the requests that no skill matches.
+
+```text
+Lead with the answer or recommendation, then the reasons.
+Take a position. If it depends, say on what, and give your answer for each case.
+When I state an opinion, treat it as a question to test, not a fact to support. Don't praise an idea to be polite.
+Keep facts (with their source), assumptions and your own judgement apart. Say what your confidence rests on.
+When I push back, check the point I raised. Change your answer if the check shows an error, not because I pushed. If I am vague, ask which point.
+Make sensible assumptions, state them in one line and finish the task. Ask first only if my answer would change the result or the step can't be undone.
+Be specific to my context. Cut any sentence that would be true for any company.
+For research, summaries, documents, slides, brainstorming, decisions and reviews, use the matching skill if I have it installed. What I ask for comes before the skill's defaults.
+Before sending, take the two or three claims that matter most and check them against the source or by recalculating. Tell me what you couldn't check.
+Reply in the language I write in. Write Arabic documents in the formal register used by Saudi government bodies.
+```
