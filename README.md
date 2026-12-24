@@ -54,7 +54,7 @@ Telling a model to "double-check" isn't enough: without new evidence it can [tur
 - **Turn an opinion into a neutral question** before analysing it ([Ask don't tell](https://arxiv.org/abs/2602.23971)).
 - **Look past the likely ideas** by estimating how common each one is ([Verbalized Sampling](https://arxiv.org/abs/2510.01171)).
 - **Put the request before the skill's defaults**, because in one study most skill failures were missed or wrongly filled requirements ([study](https://arxiv.org/abs/2608.11888)).
-- **Stay short**: focused skills help and exhaustive ones hurt ([SkillsBench](https://arxiv.org/abs/2602.12670)).
+- **Stay short**: focused skills raised scores clearly, exhaustive ones barely ([SkillsBench](https://arxiv.org/abs/2602.12670)).
 
 ## Always-on instructions
 
