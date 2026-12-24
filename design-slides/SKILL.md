@@ -7,7 +7,7 @@ description: Designs or redesigns PowerPoint slides so that they look polished a
 
 A slide looks beautiful when the eye lands on the message first and everything else lines up behind it. That comes from one clear idea, one strong visual, strict alignment and few colours. Decoration can't replace any of them.
 
-**The request and the template come first.** Use the template, layout, wording or page count you are given. The numbers below are for whatever is left open.
+**The request and the template come first.** Use the template, layout, wording or page count you are given. If there is a deck or slide to follow, use match-template first and let its card replace the numbers below. They are for whatever is left open.
 
 ## 1. Settle the message
 
