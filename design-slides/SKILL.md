@@ -1,6 +1,6 @@
 ---
 name: design-slides
-description: Designs or redesigns PowerPoint slides so that they look polished and make one point at a glance, in any template or none. Use when creating a slide, turning content into a visual, choosing a layout or chart, or improving a slide that looks plain, crowded or messy. Typical requests are "make a slide on", "design this slide", "make it look better", "make it beautiful", "visualize this", "clean up this slide", or in Arabic صمم شريحة, سو سلايد, حسن شكل الشريحة, رتب السلايد, خل العرض أجمل. For the storyline of a whole deck use structure-document first, then this skill for each slide.
+description: Designs or redesigns PowerPoint slides so that they look polished and make one point at a glance, in any template or none. Use when creating a slide, turning content into a visual, choosing a layout or chart, or improving a slide that looks plain, crowded or messy. Typical requests are "make a slide on", "design this slide", "make it look better", "make it beautiful", "visualize this", "clean up this slide", or in Arabic صمم شريحة, سو سلايد, حسن شكل الشريحة, رتب السلايد, خل العرض أجمل. For the storyline of a whole deck use structure-document first, then this skill for each slide. For BCG-style or consulting slides use consulting-slides.
 ---
 
 # Design slides
