@@ -1,6 +1,6 @@
 # Copilot skills
 
-Eight skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
+Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
 
 | Skill | What it gives you |
 |---|---|
@@ -8,6 +8,7 @@ Eight skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
 | [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
 | [design-slides](design-slides/SKILL.md) | Polished slides, in any template or none |
+| [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides, in your own template and colours |
 | [match-template](match-template/SKILL.md) | New slides that match a deck you give it |
 | [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
 | [decision-analysis](decision-analysis/SKILL.md) | One recommendation and its trade-offs |
@@ -17,6 +18,7 @@ Eight skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text
 
 - **All of them:** select **Code**, then **Download ZIP**, and extract it.
 - **One skill:** open its link in the table, then use the copy or download icon at the top right of the file.
+- **On a phone:** the folders may be folded away. Use the links in the table, or select **View all files**.
 
 ## Install
 
@@ -45,7 +47,15 @@ Copy everything below the second `---` line of a SKILL.md. Paste it into the age
 - Review important work in a new conversation with critical-review. The chat that wrote a draft is a poor judge of it.
 - When Copilot repeats a mistake, add one line about it under **Traps** in that skill.
 
-## Teach it a template
+## Make BCG-style slides in your template
+
+1. In PowerPoint, open your company's template, with two or three finished slides in it if you can. In Copilot Chat, attach it.
+2. Ask: "Use the consulting-slides skill. Take the colours, fonts and layouts from this file and build a slide on ..."
+3. Check the first slide. If a colour or a position is wrong, say so once and ask it to keep the correction for the rest.
+
+The skill holds no colours of its own, so another template gives other colours. It describes the style in words, with no logos or slides from any firm. For a public example of the style, see BCG's [Guide to Cost and Growth](https://www.bcg.com/assets/2025/executive-perspectives-guide-to-cost-and-growth-15jan.pdf).
+
+## Teach it any other template
 
 1. In PowerPoint, open the deck you want to match. In Copilot Chat, attach it.
 2. Ask: "Use the match-template skill. Learn this deck and give me its template card."
