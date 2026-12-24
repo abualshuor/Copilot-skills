@@ -18,7 +18,7 @@ Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text,
 
 - **All of them:** select **Code**, then **Download ZIP**, and extract it.
 - **One skill:** open its link in the table, then use the copy or download icon at the top right of the file.
-- **On a phone:** the folders may be folded away. Use the links in the table, or select **View all files**.
+- **On a phone:** scroll past **About** to the folders, or use the links in the table.
 
 ## Install
 
