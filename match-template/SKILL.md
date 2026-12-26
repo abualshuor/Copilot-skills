@@ -82,7 +82,7 @@ If the user only wants the template understood, go to step 7: the card is what y
 
 If you can't edit files, give a build sheet: for each slide, the model to duplicate and the new text for each element in order.
 
-**Arabic.** Arabic text has its own font and direction settings, separate from the Latin ones; read and set both. Give digits and spaces inside an Arabic sentence the Arabic language setting too, or they land on the wrong side. Between English and Arabic, mirror the title and content, leave the logo, footer and page number in place, and never flip a photo or logo.
+**Arabic.** Arabic text has its own font and direction settings, separate from the Latin ones; read and set both. Give digits and spaces inside an Arabic sentence the Arabic language setting too, or they land on the wrong side. Between English and Arabic, mirror the layout: icons, logos and photos change sides but are never flipped. To translate a finished slide, use translate-slides.
 
 ## 6. Compare
 
