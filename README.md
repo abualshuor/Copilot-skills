@@ -1,9 +1,10 @@
 # Copilot skills
 
-Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
+Ten skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
 
 | Skill | What it gives you |
 |---|---|
+| [read-context](read-context/SKILL.md) | Everything you gave it, understood and kept on one card |
 | [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
 | [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
@@ -13,6 +14,8 @@ Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text,
 | [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
 | [decision-analysis](decision-analysis/SKILL.md) | One recommendation and its trade-offs |
 | [critical-review](critical-review/SKILL.md) | A tough read before something goes out |
+
+For a deck, the usual order is read-context, structure-document, consulting-slides, critical-review. design-slides comes in when the order of an existing deck has to change.
 
 ## Get the files
 
@@ -41,11 +44,20 @@ Copy everything below the second `---` line of a SKILL.md. Paste it into the age
 ## Use
 
 - Choose GPT-6.2 Sol by name in the model picker, not Auto.
-- Ask as you normally would. To be sure that a skill is used, name it: "Use the design-slides skill."
+- Ask as you normally would. To be sure that a skill is used, name it: "Use the consulting-slides skill."
 - Say who will read the result and what they have to decide.
-- Use one to three skills on a task, for example research-brief, then decision-analysis, then design-slides.
+- Use one to three skills on a task, for example read-context, then structure-document, then consulting-slides.
 - Review important work in a new conversation with critical-review. The chat that wrote a draft is a poor judge of it.
 - When Copilot repeats a mistake, add one line about it under **Traps** in that skill.
+
+## Start a project
+
+1. Attach what you have: brief, decks, spreadsheets, emails, notes. Prefer Word, Excel and PowerPoint files to PDFs, because text taken from a PDF can come out garbled, above all in Arabic.
+2. Ask: "Use the read-context skill. Read everything I attached and give me the context card. Don't start on the slides yet."
+3. Correct the card and save it in the project folder.
+4. In each new chat, attach the card and say what you need: "Work from this context card. Use the consulting-slides skill to build a slide on ..."
+
+A new chat doesn't remember the last one. The card does that job, so update it when new material arrives. Keep it out of public repositories.
 
 ## Make BCG-style slides in your template
 
@@ -84,6 +96,7 @@ Telling a model to "double-check" isn't enough: without new evidence it can [tur
 - **Look past the likely ideas** by estimating how common each one is ([Verbalized Sampling](https://arxiv.org/abs/2510.01171)).
 - **Put the request before the skill's defaults**, because in one study most skill failures were missed or wrongly filled requirements ([study](https://arxiv.org/abs/2608.11888)).
 - **Learn each kind of slide before copying it**: leaving that step out cut the share of finished decks from 95% to 79% in one study ([PPTAgent](https://arxiv.org/abs/2501.03936)).
+- **Read one document at a time**: in one study, most models did worse, by up to 20%, when the same amount of text was split over more documents ([More Documents, Same Length](https://arxiv.org/abs/2503.04388)).
 - **Don't sort slides by feel**: tested models couldn't reliably put shuffled slides back in order, so the skill lists every slide, maps it, moves it and counts again ([VLM-SlideEval](https://arxiv.org/abs/2510.22045)).
 - **Move each item on a slide as one unit**: without that, a model put everything into one text box when the number of items changed ([SlideMatcher](https://genaicreativity.org/icml2026/files/44/44_paper.pdf)).
 - **Stay short**: focused skills raised scores clearly, exhaustive ones barely ([SkillsBench](https://arxiv.org/abs/2602.12670)).
@@ -100,7 +113,7 @@ Keep facts (with their source), assumptions and your own judgement apart. Say wh
 When I push back, check the point I raised. Change your answer if the check shows an error, not because I pushed. If I am vague, ask which point.
 Make sensible assumptions, state them in one line and finish the task. Ask first only if my answer would change the result or the step can't be undone.
 Be specific to my context. Cut any sentence that would be true for any company.
-For research, summaries, documents, slides, templates, brainstorming, decisions and reviews, use the matching skill if I have it installed. What I ask for comes before the skill's defaults.
+For background material, research, summaries, documents, slides, templates, brainstorming, decisions and reviews, use the matching skill if I have it installed. What I ask for comes before the skill's defaults.
 Before sending, take the two or three claims that matter most and check them against the source or by recalculating. Tell me what you couldn't check.
 Reply in the language I write in. Write Arabic documents in the formal register used by Saudi government bodies.
 ```
