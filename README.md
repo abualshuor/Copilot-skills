@@ -7,8 +7,8 @@ Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text,
 | [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
 | [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
-| [design-slides](design-slides/SKILL.md) | Polished slides, and a deck reshuffled to a new structure |
-| [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides, in your own template and colours |
+| [design-slides](design-slides/SKILL.md) | A deck reshuffled to a new structure, with placeholders for new slides |
+| [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides in your own template, also from a placeholder |
 | [match-template](match-template/SKILL.md) | New slides that match a deck you give it |
 | [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
 | [decision-analysis](decision-analysis/SKILL.md) | One recommendation and its trade-offs |
@@ -58,8 +58,9 @@ The skill holds no colours of its own, so another template gives other colours. 
 ## Reshuffle a deck to a new structure
 
 1. Save a copy of the deck and open it in PowerPoint. In Copilot Chat, attach it.
-2. Ask: "Use the design-slides skill. This is the new structure: ... Show me which slide goes where, then reshuffle the deck."
-3. Check the table. Every old slide has a row, and the sections that have no slide yet are listed below it.
+2. Ask: "Use the design-slides skill. This is the new structure: ... Show me which slide goes where, then reshuffle the deck and add placeholder slides for what is missing."
+3. Check the table. Every old slide has a row, and every missing slide has a row marked "new".
+4. Develop the placeholders one at a time: "Use the consulting-slides skill. Develop the placeholder on slide 7 with this information: ..."
 
 If Copilot can't move the slides itself, it gives the new order in old slide numbers. Follow it in **View > Slide Sorter**.
 
