@@ -1,6 +1,6 @@
 ---
 name: consulting-slides
-description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides" or "put this on our template", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead.
+description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides" or "put this on our template", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead. To reshuffle an existing deck to a new structure, use design-slides.
 ---
 
 # Consulting slides
