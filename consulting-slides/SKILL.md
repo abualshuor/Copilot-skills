@@ -1,11 +1,13 @@
 ---
 name: consulting-slides
-description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides" or "put this on our template", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead. To reshuffle an existing deck to a new structure, use design-slides.
+description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides", "put this on our template" or "develop this placeholder slide", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead. To reshuffle a deck to a new structure and add placeholder slides, use design-slides.
 ---
 
 # Consulting slides
 
-Busy people read these slides without a speaker. The title gives the conclusion, the body proves it, and the words in bold tell the story on their own. The style sits in the structure and the wording, not in the colours, so it works in any template.
+The title gives the conclusion, the body proves it, and the words in bold tell the story on their own. The style sits in the structure and the wording, not in the colours, so it works in any template.
+
+**A placeholder slide**: build it where it stands. Treat its working title as a claim to test, and change it if the evidence says otherwise. Replace the brief in the body, keep the section and tracker, and remove the sticker only when nothing is missing.
 
 **The request comes first, then the template, then this skill.** The template decides colours, fonts, logo and positions. This skill decides how the slide is built and worded.
 
@@ -24,13 +26,13 @@ Give each colour a role, then think in roles, not colours:
 | Quiet | Mid grey | Sources, row lines, faded items |
 | Status | Green, amber, red | Status and risk, nothing else |
 
-Read colours and fonts from the layouts and from two or three finished slides, not only from the theme list, which may still hold an older brand. Where the theme has the right value, use the theme's, so that the slide follows a later change of theme. Titles keep the template's colour and weight. If a role has no good colour, use bold.
+Read colours and fonts from the layouts and from two or three finished slides, not only from the theme list, which may still hold an older brand. Where the theme has the right value, use the theme's. Titles keep the template's colour and weight. If a role has no good colour, use bold.
 
 Use the template's own layouts and their placeholders. Look for names such as one third, four column, arrow, half, section header, big statement and agenda. If there are two sets, use the one with smaller titles (often marked "D.") for slides that are read.
 
 ## 2. Write the story first
 
-Write every title before you build anything. In order, the titles alone must tell the whole story. A usual order: executive summary, context and objectives, one slide for each question that matters, options, recommendation, plan, what we need from you.
+For a deck, write every title before you build anything. In order, the titles alone must tell the whole story. A usual order: executive summary, context and objectives, a slide for each key question, options, recommendation, plan, asks.
 
 **Title**
 
@@ -106,16 +108,13 @@ To focus on one part, fade the rest instead of adding arrows.
 
 Look at the finished slide, fix what fails and check again.
 
-- Read only the titles. Is it the whole story?
-- Read only the bold. Does it make the point?
+- Read only the titles, then only the bold. Does each tell the story?
 - Does the number in the title match the blocks below? Is every figure in a panel in the exhibit or sourced?
 - Does every colour come from the template and keep one role? Can all text be read easily on its background?
 - Does the title keep to its lines, without one or two words alone on the last? Is it clear of the sticker and logo? Is anything cut off, overlapping or out of line?
 
 ## Traps
 
-- A title that names the topic instead of the conclusion.
 - Whole sentences in bold, so nothing stands out.
-- A panel that repeats the title or reads out the chart.
 - Smaller type to make things fit. Cut words or split the slide.
 - Another firm's logo, name or colours left on the slide.
