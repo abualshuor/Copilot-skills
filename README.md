@@ -7,7 +7,7 @@ Nine skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text,
 | [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
 | [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
-| [design-slides](design-slides/SKILL.md) | Polished slides, in any template or none |
+| [design-slides](design-slides/SKILL.md) | Polished slides, and a deck reshuffled to a new structure |
 | [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides, in your own template and colours |
 | [match-template](match-template/SKILL.md) | New slides that match a deck you give it |
 | [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
@@ -55,6 +55,14 @@ Copy everything below the second `---` line of a SKILL.md. Paste it into the age
 
 The skill holds no colours of its own, so another template gives other colours. It describes the style in words, with no logos or slides from any firm. For a public example of the style, see BCG's [Guide to Cost and Growth](https://www.bcg.com/assets/2025/executive-perspectives-guide-to-cost-and-growth-15jan.pdf).
 
+## Reshuffle a deck to a new structure
+
+1. Save a copy of the deck and open it in PowerPoint. In Copilot Chat, attach it.
+2. Ask: "Use the design-slides skill. This is the new structure: ... Show me which slide goes where, then reshuffle the deck."
+3. Check the table. Every old slide has a row, and the sections that have no slide yet are listed below it.
+
+If Copilot can't move the slides itself, it gives the new order in old slide numbers. Follow it in **View > Slide Sorter**.
+
 ## Teach it any other template
 
 1. In PowerPoint, open the deck you want to match. In Copilot Chat, attach it.
@@ -75,6 +83,7 @@ Telling a model to "double-check" isn't enough: without new evidence it can [tur
 - **Look past the likely ideas** by estimating how common each one is ([Verbalized Sampling](https://arxiv.org/abs/2510.01171)).
 - **Put the request before the skill's defaults**, because in one study most skill failures were missed or wrongly filled requirements ([study](https://arxiv.org/abs/2608.11888)).
 - **Learn each kind of slide before copying it**: leaving that step out cut the share of finished decks from 95% to 79% in one study ([PPTAgent](https://arxiv.org/abs/2501.03936)).
+- **Don't sort slides by feel**: tested models couldn't reliably put shuffled slides back in order, so the skill lists every slide, maps it, moves it and counts again ([VLM-SlideEval](https://arxiv.org/abs/2510.22045)).
 - **Move each item on a slide as one unit**: without that, a model put everything into one text box when the number of items changed ([SlideMatcher](https://genaicreativity.org/icml2026/files/44/44_paper.pdf)).
 - **Stay short**: focused skills raised scores clearly, exhaustive ones barely ([SkillsBench](https://arxiv.org/abs/2602.12670)).
 
