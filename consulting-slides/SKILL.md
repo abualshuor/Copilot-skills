@@ -102,7 +102,7 @@ To focus on one part, fade the rest instead of adding arrows.
 - **Foot**: numbered notes, then "Source: ...", at 10 in Quiet.
 - **Icons**: one line style, in Main, or white on a panel.
 
-**Arabic.** Mirror the slide: title right-aligned, panel on the opposite side, first item on the right, arrows pointing left. The logo and page number stay where they are, so don't flip a layout. Take one whose panel is already on the side you need (one third has it on the left, four column on the right) and move the title. Set right-to-left direction and the template's Arabic font, or Sakkal Majalla 15% larger if it has none.
+**Arabic.** Mirror the slide: title right-aligned, panel on the opposite side, first item on the right, arrows pointing left. Icons and logos change sides but are never mirrored. Use the template's Arabic layouts. If it has none, mirror a copy of the English layout, panel and logo included. To translate a finished slide, use translate-slides. Set right-to-left direction and the template's Arabic font, or Sakkal Majalla 15% larger if it has none.
 
 ## 6. Check
 
