@@ -8,7 +8,7 @@ Twelve skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain tex
 | [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
 | [structure-document](structure-document/SKILL.md) | The order and headings of a report or memo |
-| [storyline](storyline/SKILL.md) | The story of a deck and an action title for each slide |
+| [storyline](storyline/SKILL.md) | The story of a deck, with action titles that lead from one slide to the next |
 | [design-slides](design-slides/SKILL.md) | A deck reshuffled to a new structure, with placeholders for new slides |
 | [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides in your own template, also from a placeholder or a finished deck |
 | [translate-slides](translate-slides/SKILL.md) | English slides in Arabic, or the reverse, with the layout mirrored |
@@ -76,6 +76,7 @@ A new chat doesn't remember the last one. The card does that job, so update it w
 
 - **New deck:** "Use the storyline skill. Build the storyline for a deck to ... who has to decide ... Use this context card."
 - **Finished deck:** open it in PowerPoint or attach it, then ask: "Use the storyline skill. Update the title of each slide so that the titles alone tell the story. Show me old and new side by side before you change anything."
+- **One slide:** "Use the storyline skill. Rewrite the title of slide 7 so that it connects slide 6 to slide 8."
 
 Say which titles you accept, by number. Run it again whenever slides are added, cut or moved, because the next title often stops fitting.
 
@@ -128,6 +129,7 @@ Telling a model to "double-check" isn't enough: without new evidence it can [tur
 - **Learn each kind of slide before copying it**: leaving that step out cut the share of finished decks from 95% to 79% in one study ([PPTAgent](https://arxiv.org/abs/2501.03936)).
 - **Read one document at a time**: in one study, most models did worse, by up to 20%, when the same amount of text was split over more documents ([More Documents, Same Length](https://arxiv.org/abs/2503.04388)).
 - **Write titles as full sentences**: in a university pilot study, students answered 79% of the test questions right after slides with sentence titles, against 69% after slides with topic titles, although the slides differed in other ways too ([Alley and others](https://peer.asee.org/testing-the-effect-of-sentence-headlines-in-teaching-slides.pdf)).
+- **Connect slides through their content, with few linking words**: in a study with 794 school students, words such as "however" made texts easier to follow, words such as "also" made them harder ([study](https://doi.org/10.1080/0163853X.2019.1605257)). It tested running text, not slides.
 - **Mirror the layout, not the logo**: Apple's guide for right-to-left languages says the same, because a flipped logo [confuses people](https://developer.apple.com/design/human-interface-guidelines/right-to-left). For charts there is no agreed rule: of the Arabic news charts with numbers or years in one study, [58% ran left to right and 33% were mirrored](https://discovery.ucl.ac.uk/10194127/1/Alebri_accessible-2024_VIS_RTL_short_paper.pdf). So the skill keeps one direction and tells you which.
 - **Don't sort slides by feel**: tested models couldn't reliably put shuffled slides back in order, so the skill lists every slide, maps it, moves it and counts again ([VLM-SlideEval](https://arxiv.org/abs/2510.22045)).
 - **Move each item on a slide as one unit**: without that, a model put everything into one text box when the number of items changed ([SlideMatcher](https://genaicreativity.org/icml2026/files/44/44_paper.pdf)).
