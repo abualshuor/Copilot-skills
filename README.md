@@ -1,22 +1,34 @@
 # Copilot skills
 
-Eleven skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
+Twelve skills for Microsoft Copilot, written for GPT-6.2 Sol. They are plain text, with no code.
 
 | Skill | What it gives you |
 |---|---|
 | [read-context](read-context/SKILL.md) | Everything you gave it, understood and kept on one card |
 | [research-brief](research-brief/SKILL.md) | A sourced answer, with the evidence graded |
 | [summarize-document](summarize-document/SKILL.md) | The main point, the facts that matter, what to do |
-| [structure-document](structure-document/SKILL.md) | The order and headings of a report, memo or deck |
+| [structure-document](structure-document/SKILL.md) | The order and headings of a report or memo |
+| [storyline](storyline/SKILL.md) | The story of a deck and an action title for each slide |
 | [design-slides](design-slides/SKILL.md) | A deck reshuffled to a new structure, with placeholders for new slides |
-| [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides in your own template, also from a placeholder |
+| [consulting-slides](consulting-slides/SKILL.md) | BCG-style slides in your own template, also from a placeholder or a finished deck |
 | [translate-slides](translate-slides/SKILL.md) | English slides in Arabic, or the reverse, with the layout mirrored |
 | [match-template](match-template/SKILL.md) | New slides that match a deck you give it |
 | [brainstorm-options](brainstorm-options/SKILL.md) | Ideas that differ, then a ranked shortlist |
 | [decision-analysis](decision-analysis/SKILL.md) | One recommendation and its trade-offs |
 | [critical-review](critical-review/SKILL.md) | A tough read before something goes out |
 
-For a deck, the usual order is read-context, structure-document, consulting-slides, critical-review. design-slides comes in when the order of an existing deck has to change, and translate-slides when the finished deck is needed in the other language.
+## Which one when
+
+**A deck**
+
+1. **read-context** to understand everything you have
+2. **storyline** for the messages, their order and the titles
+3. **consulting-slides** to build the slides in your template, or to convert finished ones
+4. **critical-review** in a new chat, before it goes out
+
+Only if needed: **design-slides** to move the slides of a deck to a new order, **translate-slides** for the other language.
+
+**A report or memo**: structure-document takes the place of storyline and consulting-slides.
 
 ## Get the files
 
@@ -47,7 +59,7 @@ Copy everything below the second `---` line of a SKILL.md. Paste it into the age
 - Choose GPT-6.2 Sol by name in the model picker, not Auto.
 - Ask as you normally would. To be sure that a skill is used, name it: "Use the consulting-slides skill."
 - Say who will read the result and what they have to decide.
-- Use one to three skills on a task, for example read-context, then structure-document, then consulting-slides.
+- Use one to three skills on a task, for example read-context, then storyline, then consulting-slides.
 - Review important work in a new conversation with critical-review. The chat that wrote a draft is a poor judge of it.
 - When Copilot repeats a mistake, add one line about it under **Traps** in that skill.
 
@@ -60,11 +72,20 @@ Copy everything below the second `---` line of a SKILL.md. Paste it into the age
 
 A new chat doesn't remember the last one. The card does that job, so update it when new material arrives. Keep it out of public repositories.
 
+## Build or fix the storyline of a deck
+
+- **New deck:** "Use the storyline skill. Build the storyline for a deck to ... who has to decide ... Use this context card."
+- **Finished deck:** open it in PowerPoint or attach it, then ask: "Use the storyline skill. Update the title of each slide so that the titles alone tell the story. Show me old and new side by side before you change anything."
+
+Say which titles you accept, by number. Run it again whenever slides are added, cut or moved, because the next title often stops fitting.
+
 ## Make BCG-style slides in your template
 
 1. In PowerPoint, open your company's template, with two or three finished slides in it if you can. In Copilot Chat, attach it.
 2. Ask: "Use the consulting-slides skill. Take the colours, fonts and layouts from this file and build a slide on ..."
 3. Check the first slide. If a colour or a position is wrong, say so once and ask it to keep the correction for the rest.
+
+To convert a finished deck, paste its slides into the template with **Use Destination Theme**, then ask: "Use the consulting-slides skill. Convert these finished slides to this template and keep all their content. Do the first two, then wait for my OK."
 
 The skill holds no colours of its own, so another template gives other colours. It describes the style in words, with no logos or slides from any firm. For a public example of the style, see BCG's [Guide to Cost and Growth](https://www.bcg.com/assets/2025/executive-perspectives-guide-to-cost-and-growth-15jan.pdf).
 
@@ -106,6 +127,7 @@ Telling a model to "double-check" isn't enough: without new evidence it can [tur
 - **Put the request before the skill's defaults**, because in one study most skill failures were missed or wrongly filled requirements ([study](https://arxiv.org/abs/2608.11888)).
 - **Learn each kind of slide before copying it**: leaving that step out cut the share of finished decks from 95% to 79% in one study ([PPTAgent](https://arxiv.org/abs/2501.03936)).
 - **Read one document at a time**: in one study, most models did worse, by up to 20%, when the same amount of text was split over more documents ([More Documents, Same Length](https://arxiv.org/abs/2503.04388)).
+- **Write titles as full sentences**: in a university pilot study, students answered 79% of the test questions right after slides with sentence titles, against 69% after slides with topic titles, although the slides differed in other ways too ([Alley and others](https://peer.asee.org/testing-the-effect-of-sentence-headlines-in-teaching-slides.pdf)).
 - **Mirror the layout, not the logo**: Apple's guide for right-to-left languages says the same, because a flipped logo [confuses people](https://developer.apple.com/design/human-interface-guidelines/right-to-left). For charts there is no agreed rule: of the Arabic news charts with numbers or years in one study, [58% ran left to right and 33% were mirrored](https://discovery.ucl.ac.uk/10194127/1/Alebri_accessible-2024_VIS_RTL_short_paper.pdf). So the skill keeps one direction and tells you which.
 - **Don't sort slides by feel**: tested models couldn't reliably put shuffled slides back in order, so the skill lists every slide, maps it, moves it and counts again ([VLM-SlideEval](https://arxiv.org/abs/2510.22045)).
 - **Move each item on a slide as one unit**: without that, a model put everything into one text box when the number of items changed ([SlideMatcher](https://genaicreativity.org/icml2026/files/44/44_paper.pdf)).
@@ -123,7 +145,7 @@ Keep facts (with their source), assumptions and your own judgement apart. Say wh
 When I push back, check the point I raised. Change your answer if the check shows an error, not because I pushed. If I am vague, ask which point.
 Make sensible assumptions, state them in one line and finish the task. Ask first only if my answer would change the result or the step can't be undone.
 Be specific to my context. Cut any sentence that would be true for any company.
-For background material, research, summaries, documents, slides, translations, templates, brainstorming, decisions and reviews, use the matching skill if I have it installed. What I ask for comes before the skill's defaults.
+For background material, research, summaries, documents, storylines, slides, translations, templates, brainstorming, decisions and reviews, use the matching skill if I have it installed. What I ask for comes before the skill's defaults.
 Before sending, take the two or three claims that matter most and check them against the source or by recalculating. Tell me what you couldn't check.
 Reply in the language I write in. Write Arabic documents in the formal register used by Saudi government bodies.
 ```
