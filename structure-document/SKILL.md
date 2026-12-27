@@ -1,6 +1,6 @@
 ---
 name: structure-document
-description: Plans, writes or reorganises a document or presentation so that the message, order and headings serve the reader. Use for reports, memos, proposals, policies, business cases, executive summaries, decks and storylines, for turning notes or raw content into a document, and for drafts that feel long, scattered or unclear. Typical requests are "structure this", "make an outline", "build the storyline", "organise these points", "turn this into slides", or in Arabic رتب المحتوى, هيكلة العرض, هيكل التقرير, اكتب مذكرة, ملخص تنفيذي. When a deck already exists, set its new structure here, then let design-slides reshuffle the slides. Not for researching facts or for critiquing a finished draft.
+description: Plans, writes or reorganises a written document so that the message, order and headings serve the reader. Use for reports, memos, written proposals, policies, business cases and executive summaries, for turning notes or raw content into a document, and for drafts that feel long, scattered or unclear. Typical requests are "structure this", "make an outline", "organise these points", "write the memo", or in Arabic رتب المحتوى, هيكل التقرير, اكتب مذكرة, ملخص تنفيذي. For the story and the titles of a deck use storyline. Not for researching facts or for critiquing a finished draft.
 ---
 
 # Structure a document
@@ -16,7 +16,7 @@ Work out from the request and the material:
 - **Reader**: who will act on this, and what they already know.
 - **Action**: what they should approve, decide or do.
 - **Message**: the one sentence they should be able to repeat to someone else.
-- **Format**: Word, slides or email, and how long it can be.
+- **Format**: Word or email, and how long it can be. If it has to be slides, use the storyline skill when it is installed.
 
 Put these in two lines at the top of your reply, then carry on. Ask first only if a missing piece would lead to a different document. If the material doesn't support a clear message, say what is missing; don't cover it with general wording.
 
@@ -44,8 +44,6 @@ If none fits, list the questions this reader would ask and answer them in that o
 - Order by importance to the reader, not by the order in which the work was done.
 - Each section gets its evidence and the form that shows it best: a table to compare, a chart for a trend, text for an argument.
 - Method, history and long data go to an appendix.
-
-For slides, each one carries a single message. The title states it as a full sentence, the body proves it, and the source is on the slide. For layout and look, or to move the slides of an existing deck into the new order, carry on with the design-slides skill when it is installed.
 
 ## 5. Test the skeleton before writing
 
