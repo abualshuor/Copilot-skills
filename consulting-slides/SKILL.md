@@ -1,19 +1,21 @@
 ---
 name: consulting-slides
-description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides", "put this on our template" or "develop this placeholder slide", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead. To reshuffle a deck to a new structure and add placeholder slides, use design-slides.
+description: Builds slides the way top strategy firms do (BCG, McKinsey and Bain style), with a full-sentence title, one exhibit that proves it, a "so what" panel and bold key phrases, in the colours, fonts and layouts of whatever template the user shares. Use for any slide or deck for executives, clients, boards or steering committees, and whenever the user says "BCG style", "consulting slide", "strategy deck", "like our firm's slides", "put this on our template", "convert this deck" or "develop this placeholder slide", or in Arabic بأسلوب بي سي جي, شرائح استشارية, عرض تنفيذي, سو لي سلايد على قالبنا. To copy a deck of another kind, use match-template instead. To reshuffle a deck to a new structure and add placeholder slides, use design-slides.
 ---
 
 # Consulting slides
 
-The title gives the conclusion, the body proves it, and the words in bold tell the story on their own. The style sits in the structure and the wording, not in the colours, so it works in any template.
+The title gives the conclusion, the body proves it, and the words in bold tell the story on their own. The style sits in structure and wording, not in colours.
 
-**A placeholder slide**: build it where it stands. Treat its working title as a claim to test, and change it if the evidence says otherwise. Replace the brief in the body, keep the section and tracker, and remove the sticker only when nothing is missing.
+**A placeholder slide**: build it where it stands. Its working title is a claim to test. Replace the brief in the body, keep the section and tracker, and remove the sticker only when nothing is missing.
+
+**A finished slide or deck**: keep everything it says. List its facts, figures, sources, notes and trackers first and tick them off at the end. Give each slide the template layout that fits its content, then bring title, wording and exhibit into this style. Remove the old logo, colours and fonts. Show two slides before you do the rest, and say what you shortened.
 
 **The request comes first, then the template, then this skill.** The template decides colours, fonts, logo and positions. This skill decides how the slide is built and worded.
 
 ## 1. Take the look from the template
 
-Use the file the user shares or has open. If there is none, ask for it once and meanwhile use greys and one strong colour.
+Use the file the user shares or has open. If there is none, ask once and meanwhile use greys and one strong colour.
 
 Give each colour a role, then think in roles, not colours:
 
@@ -30,17 +32,16 @@ Read colours and fonts from the layouts and from two or three finished slides, n
 
 Use the template's own layouts and their placeholders. Look for names such as one third, four column, arrow, half, section header, big statement and agenda. If there are two sets, use the one with smaller titles (often marked "D.") for slides that are read.
 
-## 2. Write the story first
+## 2. Write the title first
 
-For a deck, write every title before you build anything. In order, the titles alone must tell the whole story. A usual order: executive summary, context and objectives, a slide for each key question, options, recommendation, plan, asks.
+For a deck, settle all titles before you build anything, with the storyline skill if it is installed. The titles alone must tell the whole story.
 
 **Title**
 
 - A full sentence with the conclusion: 10 to 20 words, two lines at most (more inside a panel), sentence case, no full stop.
 - If the body shows a number of things, the title says how many: "3 phases" above three blocks.
 - Slides on the same argument share a prefix, as in "Market size | ...".
-- Each title follows from the last: "However, ...", "Once the scope is agreed, ...", "To deliver this, ...".
-- A proposal says "We propose" and gives from and to: "We propose raising the budget from 4 to 6 million".
+- Each title follows from the last: "However, ...", "To deliver this, ...".
 
 **Body**
 
@@ -48,7 +49,7 @@ For a deck, write every title before you build anything. In order, the titles al
 - Actions start with a verb, descriptions with a noun. No full stops.
 - The line above the exhibit gives subject, unit and year, or asks the question it answers.
 - 90 to 180 words on a slide that is read. Above 250, split it and mark the titles (1/2) and (2/2).
-- Never invent a figure. Write "xx" and add the sticker "Illustrative" until the user gives it.
+- Never invent a figure. Write "xx" and add the sticker "Illustrative".
 
 **Weak slide:** the title "Regional market overview", a chart in five colours and a panel that reads it out.
 
@@ -102,7 +103,7 @@ To focus on one part, fade the rest instead of adding arrows.
 - **Foot**: numbered notes, then "Source: ...", at 10 in Quiet.
 - **Icons**: one line style, in Main, or white on a panel.
 
-**Arabic.** Mirror the slide: title right-aligned, panel on the opposite side, first item on the right, arrows pointing left. Icons and logos change sides but are never mirrored. Use the template's Arabic layouts. If it has none, mirror a copy of the English layout, panel and logo included. To translate a finished slide, use translate-slides. Set right-to-left direction and the template's Arabic font, or Sakkal Majalla 15% larger if it has none.
+**Arabic.** Mirror the slide: title right-aligned, panel on the opposite side, first item on the right, arrows pointing left. Icons and logos change sides but are never mirrored. Use the template's Arabic layouts. If it has none, mirror a copy of the English layout, panel and logo included. For translations use translate-slides. Set right-to-left direction and the template's Arabic font, or Sakkal Majalla 15% larger if it has none.
 
 ## 6. Check
 
